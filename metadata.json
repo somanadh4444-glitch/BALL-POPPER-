@@ -1,0 +1,10 @@
+{
+  "name": "Ball Popper",
+  "description": "An interactive, high-vibe arcade game where you pop falling balls before they hit the ground using web camera hand tracking or mouse, featuring power-ups, progressive difficulty, and juicy visual effects.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
