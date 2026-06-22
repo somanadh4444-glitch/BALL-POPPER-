@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+🎮 Hand Gesture Controlled Game
 
-# Run and deploy your AI Studio app
+An interactive web-based game that uses real-time hand tracking to control gameplay through a webcam. Built with React, TypeScript, Vite, and Google's MediaPipe Hands, the project enables touchless interaction by detecting and tracking hand movements directly in the browser.
 
-This contains everything you need to run your app locally.
+Features:-
+✋ Real-time hand tracking
+📷 Webcam-based controls
+⚡ Fast and responsive gameplay
+🌐 Runs entirely in the browser
+🎯 Gesture-based interaction
+📱 Modern React + TypeScript architecture
 
-View your app in AI Studio: https://ai.studio/apps/f16b9d73-b1c7-4830-b0d5-ba6807acd570
+Tech Stack:-
+1. React
+2. TypeScript
+3. Vite
+4. MediaPipe Hands
+5. HTML5 Canvas
+6. Web APIs
 
-## Run Locally
+How It Works:-
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The application accesses the user's webcam, processes video frames using MediaPipe Hands, and tracks hand landmarks in real time. These hand movements are then translated into game controls, creating a natural and immersive touch-free gaming experience.
