@@ -14,9 +14,8 @@ Tech Stack:-
 1. React
 2. TypeScript
 3. Vite
-4. MediaPipe Hands
-5. HTML5 Canvas
-6. Web APIs
+4. HTML5 Canvas
+5. Web APIs
 
 How It Works:-
 
